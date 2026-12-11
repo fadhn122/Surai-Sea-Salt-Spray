@@ -1,0 +1,307 @@
+/* ---------- SELECTOR TAG SALMAN ---------- */
+body {
+  background-color: #0e2b27;
+  color: #dcebe3;
+}
+h1, h2, h3, h5 {
+  font-weight: bold;
+  color: #f7f1e4;
+}
+p { margin-bottom: 12px; }
+
+/* ---------- HYPERLINK (Bab VI hlm. 32-33) SALMAN ---------- */
+a { color: #dcebe3; }
+a:hover { color: white; }
+
+/* ---------- SELECTOR ID (#) SALMAN ---------- */
+#hero {
+  background-color: #143a35;
+  padding: 40px 0;
+}
+#beli {
+  background-color: #f7f1e4;
+  color: #173b36;
+}
+#beli h2 { color: #173b36; }
+#hasil {
+  display: none;
+  background-color: #f7f1e4;
+  color: #173b36;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+/* ---------- SELECTOR CLASS (.) SALMAN ---------- */
+.bagian { padding: 64px 0; }
+.latar-tint { background-color: #143a35; }
+
+.label-kecil {
+  color: #a9c3b8;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.judul-bagian { font-size: 32px; margin-bottom: 28px; }
+.judul-besar { font-size: 44px; line-height: 1.1; }
+
+.tombol-krem {
+  background-color: #f7f1e4;
+  color: #0e2b27;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+}
+.tombol-krem:hover { background-color: white; color: #0e2b27; }
+
+.tombol-hijau {
+  background-color: #1c4b44;
+  color: #f7f1e4;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+}
+.tombol-hijau:hover { background-color: #12332e; color: white; }
+
+.foto-lengkung { border-radius: 160px 160px 24px 24px; }
+.foto { border-radius: 20px; }
+
+/* ---------- FLEXBOX (Bab VII hlm. 36-38) RASYID ---------- */
+.kartu-bahan {
+  display: flex;
+  flex-direction: row;
+  background-color: #f7f1e4;
+  color: #173b36;
+  border-radius: 16px;
+  padding: 16px;
+  height: 100%;
+}
+.kartu-bahan h5 { color: #173b36; font-size: 17px; margin-bottom: 4px; }
+.kartu-bahan p { margin-bottom: 0; font-size: 14px; }
+.ikon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  margin-right: 14px;
+  border-radius: 50%;
+  background-color: #1c4b44;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ikon svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: #f7f1e4;
+  stroke-width: 1.6;
+}
+
+.langkah {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 20px;
+}
+.nomor {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  margin-right: 16px;
+  border-radius: 50%;
+  background-color: #f7f1e4;
+  color: #0e2b27;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.langkah h5 { font-size: 17px; margin-bottom: 4px; }
+.langkah p { margin-bottom: 0; }
+
+/* ---------- CSS GRID (Bab VII hlm. 39-43) RASYID ---------- */
+.sorotan {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 28px;
+}
+.sorotan div {
+  border: 1px solid #2a5c54;
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 13px;
+}
+.sorotan b { display: block; font-size: 20px; color: #f7f1e4; }
+
+.pilihan-harga {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.pilihan-harga div {
+  background-color: #143a35;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+}
+.pilihan-harga b { display: block; font-size: 20px; color: #f7f1e4; }
+
+/* ---------- TABEL (Bab VI + Bootstrap Table) RASYID ---------- */
+.tabel-hijau th, .tabel-hijau td {
+  background-color: #143a35;
+  color: #dcebe3;
+  border-color: #2a5c54;
+}
+.tabel-hijau tr:hover td { background-color: #1b4a43; }
+
+/* ---------- PANEL FORM RASYID ---------- */
+.panel-form {
+  background-color: #1c4b44;
+  color: #dcebe3;
+  border-radius: 20px;
+  padding: 24px;
+}
+.panel-form label { color: #f7f1e4; }
+
+/* ---------- TESTIMONI & BAGIAN TAMBAHAN ILHAM WAHYUDI ---------- */
+.kartu-testi {
+  background-color: #0e2b27;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100%;
+}
+.lencana {
+  display: inline-block;
+  border: 1px solid #2a5c54;
+  border-radius: 50px;
+  padding: 6px 16px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #a9c3b8;
+}
+.kotak-foto { position: relative; }
+.lencana-foto {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background-color: #0e2b27;
+  color: #f7f1e4;
+  border-radius: 50px;
+  padding: 6px 16px;
+  font-size: 13px;
+}
+.baris-harga {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.baris-harga a { margin-left: 24px; }
+.info-tambahan {
+  border: 1px solid #2a5c54;
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 12px;
+}
+.info-tambahan p { margin-bottom: 10px; font-size: 14px; }
+.info-tambahan p:last-child { margin-bottom: 0; }
+.info-tambahan b { color: #f7f1e4; }
+.tag-testi {
+  color: #4fd8a4;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.bintang { color: #f5b50a; }
+.akordeon .accordion-item {
+  background-color: #143a35;
+  color: #dcebe3;
+  border-color: #2a5c54;
+}
+.akordeon .accordion-button {
+  background-color: #143a35;
+  color: #f7f1e4;
+  font-weight: bold;
+  box-shadow: none;
+}
+.akordeon .accordion-button:not(.collapsed) { background-color: #1b4a43; }
+.akordeon .accordion-button::after { filter: invert(1); }
+
+/* ---------- NAVBAR & FOOTER ILHAM WAHYUDI ---------- */
+/* Navbar: melayang di atas banner, efek blur (glass) */
+html { scroll-padding-top: 70px; scroll-behavior: smooth; }
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  background-color: rgba(14, 43, 39, 0.45);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(247, 241, 228, 0.15);
+}
+
+/* Banner pembuka: memenuhi layar saat website dibuka RASYA */
+.banner-awal {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 420px;
+  overflow: hidden;
+  background-color: #0e2b27;
+}
+.banner-awal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.banner-awal::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 22%;
+  background: linear-gradient(to bottom, rgba(20, 58, 53, 0), #143a35);
+  pointer-events: none;
+}
+.panah-turun {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(247, 241, 228, 0.6);
+  border-radius: 50%;
+  color: #f7f1e4;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  background-color: rgba(14, 43, 39, 0.35);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.panah-turun:hover { color: white; background-color: rgba(14, 43, 39, 0.6); }
+@media (max-width: 767px) {
+  .banner-awal { height: auto; min-height: 0; }
+  .banner-awal img { height: auto; }
+}
+.navbar .nav-link { color: #dcebe3; }
+.navbar .nav-link:hover { color: white; text-decoration: underline; }
+.navbar-toggler { border-color: #2a5c54; }
+
+footer {
+  background-color: #072925;
+  padding: 48px 0 24px 0;
+  font-size: 15px;
+}
+footer h6 { color: #f7f1e4; margin-bottom: 14px; }
+footer ul { list-style: none; padding-left: 0; }
+footer li { margin-bottom: 6px; }
